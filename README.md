@@ -4,5 +4,5 @@ I’m building **ChuringaMemory**, a local-first project memory for AI-assisted 
 
 An agent can retrieve context for a specific project through MCP and propose memory updates. The project owner reviews those updates and decides what becomes part of the project’s memory.
 
-[ChuringaMemory documentation](https://github.com/sergey-churinga/ChuringaMemory) · [Документация на русском](https://github.com/sergey-churinga/ChuringaMemory/blob/main/README.ru.md)
+[ChuringaMemory documentation](https://github.com/sergey-churinga/ChuringaMemory) · [Russian documentation](https://github.com/sergey-churinga/ChuringaMemory/blob/main/README.ru.md)
 
