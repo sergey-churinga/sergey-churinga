@@ -2,7 +2,9 @@
 
 *The art of continuity.*
 
-We build tools that help people and AI agents work together on long-term projects without losing their accumulated experience.
+We build tools that help people and AI agents work together on long-term projects without losing the thread.
+
+Our goal is continuity for AI, and clarity and control for the people who guide it.
 
 **ChuringaMemory 0.1.0 Early Access is now available for Windows x64.** Free for personal and internal commercial use.
 
