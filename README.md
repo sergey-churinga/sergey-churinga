@@ -16,7 +16,7 @@ Our goal is continuity for AI, and clarity and control for the people who guide 
 
 **Independent product developer · AI systems & continuity**
 
-I design and build tools for long-running collaboration between people and AI agents, with a focus on reliability, transparency and human control.
+**I design and build tools that help developers and AI agents collaborate on long-term projects, with a focus on reliability, transparency, and human control.**
 
 ### Areas of focus
 
